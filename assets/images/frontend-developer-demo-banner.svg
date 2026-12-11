@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title description">
+  <title id="title">Frontend Developer demo role</title>
+  <desc id="description">A modern responsive browser and interface illustration for a frontend developer role.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102b46"/><stop offset="1" stop-color="#176f83"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#70ead4"/><stop offset="1" stop-color="#7c9cff"/></linearGradient>
+  </defs>
+  <rect width="1200" height="480" rx="28" fill="url(#bg)"/>
+  <circle cx="1040" cy="80" r="210" fill="#64e3d6" opacity=".1"/>
+  <rect x="66" y="74" width="510" height="330" rx="22" fill="#f8fbff" fill-opacity=".97"/>
+  <path d="M88 74h466a22 22 0 0 1 22 22v46H66V96a22 22 0 0 1 22-22Z" fill="#dce8f4"/>
+  <circle cx="98" cy="106" r="6" fill="#ec7c8d"/><circle cx="120" cy="106" r="6" fill="#edc76e"/><circle cx="142" cy="106" r="6" fill="#66c9a2"/>
+  <rect x="180" y="93" width="280" height="26" rx="13" fill="#f8fbff"/>
+  <rect x="92" y="157" width="130" height="220" rx="13" fill="#eaf0f8"/>
+  <rect x="108" y="177" width="82" height="10" rx="5" fill="#8ea3bd"/>
+  <rect x="108" y="202" width="96" height="10" rx="5" fill="#c3cfde"/>
+  <rect x="108" y="227" width="70" height="10" rx="5" fill="#c3cfde"/>
+  <rect x="108" y="252" width="88" height="10" rx="5" fill="#c3cfde"/>
+  <rect x="108" y="277" width="62" height="10" rx="5" fill="#c3cfde"/>
+  <rect x="245" y="157" width="306" height="116" rx="14" fill="url(#accent)"/>
+  <rect x="266" y="179" width="115" height="11" rx="6" fill="#fff" opacity=".92"/>
+  <rect x="266" y="202" width="210" height="8" rx="4" fill="#fff" opacity=".6"/>
+  <rect x="266" y="220" width="170" height="8" rx="4" fill="#fff" opacity=".42"/>
+  <rect x="245" y="291" width="144" height="86" rx="12" fill="#eaf0f8"/>
+  <rect x="402" y="291" width="149" height="86" rx="12" fill="#eaf0f8"/>
+  <circle cx="280" cy="327" r="14" fill="#59b9b1"/><rect x="305" y="319" width="58" height="8" rx="4" fill="#9cadc1"/><rect x="305" y="336" width="44" height="7" rx="4" fill="#c2cedb"/>
+  <circle cx="438" cy="327" r="14" fill="#7c8fe0"/><rect x="463" y="319" width="64" height="8" rx="4" fill="#9cadc1"/><rect x="463" y="336" width="48" height="7" rx="4" fill="#c2cedb"/>
+  <g transform="translate(650 128)" font-family="Arial,sans-serif">
+    <rect width="137" height="38" rx="19" fill="#fff" fill-opacity=".12" stroke="#81ead8" stroke-opacity=".65"/>
+    <text x="23" y="25" fill="#a9f6e8" font-size="14" font-weight="700" letter-spacing="1">DIGITAL PRODUCT</text>
+    <text x="0" y="112" fill="#fff" font-size="41" font-weight="700">Frontend</text>
+    <text x="0" y="162" fill="#fff" font-size="41" font-weight="700">Developer</text>
+    <text x="2" y="207" fill="#d3eaf0" font-size="19">Shape responsive, accessible user experiences.</text>
+    <text x="2" y="252" fill="#8be9d8" font-size="16" font-weight="600">TECHCORP SOLUTIONS</text>
+    <path d="M0 292h175" stroke="url(#accent)" stroke-linecap="round" stroke-width="5"/>
+  </g>
+</svg>

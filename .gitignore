@@ -1,0 +1,14 @@
+/vendor/
+/config/mail.local.php
+/config/database.php
+/uploads/*
+!/uploads/resumes/
+/uploads/resumes/*
+!/uploads/resumes/.htaccess
+/tools/start-skillbridge-mariadb.ps1
+/flywears/
+.env
+.env.*
+!.env.example
+*.log
+*.pid

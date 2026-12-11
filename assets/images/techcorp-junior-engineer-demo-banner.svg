@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title description">
+  <title id="title">Junior Software Engineer at TechCorp Solutions</title>
+  <desc id="description">A custom technology-themed banner with code editor panels and the Junior Software Engineer demo role.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101832"/>
+      <stop offset=".55" stop-color="#202d62"/>
+      <stop offset="1" stop-color="#176f86"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6de5df" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#7c8cff" stop-opacity=".7"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#071126" flood-opacity=".35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="480" rx="28" fill="url(#background)"/>
+  <circle cx="1050" cy="55" r="205" fill="#63d9d3" opacity=".09"/>
+  <circle cx="1110" cy="470" r="245" fill="#8290ff" opacity=".12"/>
+  <path d="M0 400C190 325 274 455 462 385s290-78 438-18 205 38 300-5v118H0Z" fill="#09142e" opacity=".3"/>
+  <g filter="url(#shadow)" transform="translate(68 78)">
+    <rect width="484" height="310" rx="20" fill="#111a30" stroke="#91b9d1" stroke-opacity=".35"/>
+    <path d="M20 0h444a20 20 0 0 1 20 20v38H0V20A20 20 0 0 1 20 0Z" fill="#1d2944"/>
+    <circle cx="26" cy="29" r="6" fill="#ff7f7f"/>
+    <circle cx="48" cy="29" r="6" fill="#ffd16d"/>
+    <circle cx="70" cy="29" r="6" fill="#5ed7ad"/>
+    <rect x="130" y="18" width="210" height="22" rx="8" fill="#121b31"/>
+    <text x="149" y="34" fill="#9daec6" font-family="Arial, Helvetica, sans-serif" font-size="12">app.js</text>
+    <text x="28" y="95" fill="#697b9a" font-family="Arial, Helvetica, sans-serif" font-size="15">01</text>
+    <text x="60" y="95" fill="#8ce5dc" font-family="Consolas, monospace" font-size="17">const</text>
+    <text x="119" y="95" fill="#e2ecff" font-family="Consolas, monospace" font-size="17">buildSolution</text>
+    <text x="253" y="95" fill="#c0cbdf" font-family="Consolas, monospace" font-size="17">= () =&gt; {</text>
+    <text x="28" y="132" fill="#697b9a" font-family="Arial, Helvetica, sans-serif" font-size="15">02</text>
+    <text x="78" y="132" fill="#b9a6ff" font-family="Consolas, monospace" font-size="17">return</text>
+    <text x="145" y="132" fill="#f3ce86" font-family="Consolas, monospace" font-size="17">{</text>
+    <text x="169" y="132" fill="#a5d6ff" font-family="Consolas, monospace" font-size="17">ideas</text>
+    <text x="225" y="132" fill="#c0cbdf" font-family="Consolas, monospace" font-size="17">, people,</text>
+    <text x="320" y="132" fill="#8ce5dc" font-family="Consolas, monospace" font-size="17">impact</text>
+    <text x="386" y="132" fill="#f3ce86" font-family="Consolas, monospace" font-size="17">}</text>
+    <text x="28" y="169" fill="#697b9a" font-family="Arial, Helvetica, sans-serif" font-size="15">03</text>
+    <text x="78" y="169" fill="#c0cbdf" font-family="Consolas, monospace" font-size="17">.map(</text>
+    <text x="135" y="169" fill="#f3ce86" font-family="Consolas, monospace" font-size="17">experience</text>
+    <text x="245" y="169" fill="#c0cbdf" font-family="Consolas, monospace" font-size="17">=&gt;</text>
+    <text x="270" y="169" fill="#8ce5dc" font-family="Consolas, monospace" font-size="17">growth</text>
+    <text x="340" y="169" fill="#c0cbdf" font-family="Consolas, monospace" font-size="17">);</text>
+    <rect x="28" y="208" width="428" height="1" fill="#35435f"/>
+    <circle cx="39" cy="250" r="5" fill="#67dfd4"/>
+    <text x="55" y="255" fill="#a8bad2" font-family="Arial, Helvetica, sans-serif" font-size="14">Ready to learn, build, and collaborate</text>
+    <rect x="28" y="275" width="236" height="8" rx="4" fill="url(#glow)" opacity=".75"/>
+  </g>
+  <g transform="translate(630 112)">
+    <rect x="0" y="0" width="126" height="34" rx="17" fill="#d9fffa" fill-opacity=".12" stroke="#8be7df" stroke-opacity=".45"/>
+    <circle cx="18" cy="17" r="4" fill="#8be7df"/>
+    <text x="31" y="22" fill="#a9f3e8" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">DEMO ROLE</text>
+    <text x="0" y="106" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">Junior Software</text>
+    <text x="0" y="157" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">Engineer</text>
+    <text x="2" y="198" fill="#c5d5ef" font-family="Arial, Helvetica, sans-serif" font-size="20">Build useful products with a growing team.</text>
+    <text x="2" y="244" fill="#8fe5df" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">TECHCORP SOLUTIONS</text>
+    <path d="M4 292h150" stroke="url(#glow)" stroke-linecap="round" stroke-width="5"/>
+  </g>
+</svg>

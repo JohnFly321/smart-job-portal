@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title description">
+  <title id="title">Data Scientist demo role</title>
+  <desc id="description">A data visualization with a chart, network nodes, and a Data Scientist role label.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#13213e"/><stop offset="1" stop-color="#493778"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#62e0c3"/><stop offset="1" stop-color="#9b9aff"/></linearGradient>
+  </defs>
+  <rect width="1200" height="480" rx="28" fill="url(#bg)"/>
+  <circle cx="190" cy="30" r="230" fill="#5edbc9" opacity=".08"/>
+  <rect x="68" y="75" width="500" height="330" rx="22" fill="#101a30" stroke="#a9adff" stroke-opacity=".38"/>
+  <text x="98" y="118" fill="#eaf0ff" font-family="Arial,sans-serif" font-size="17" font-weight="700">INSIGHTS OVER TIME</text>
+  <text x="98" y="143" fill="#8e9bb5" font-family="Arial,sans-serif" font-size="13">sample trend analysis</text>
+  <path d="M110 340H530M110 290H530M110 240H530M110 190H530" stroke="#34415d" stroke-width="1"/>
+  <path d="M122 322 192 286 260 300 328 235 397 251 465 178 525 194" fill="none" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#e1fff9" stroke="#5edbc9" stroke-width="4">
+    <circle cx="122" cy="322" r="7"/><circle cx="192" cy="286" r="7"/><circle cx="260" cy="300" r="7"/><circle cx="328" cy="235" r="7"/><circle cx="397" cy="251" r="7"/><circle cx="465" cy="178" r="7"/><circle cx="525" cy="194" r="7"/>
+  </g>
+  <g transform="translate(650 128)" font-family="Arial,sans-serif">
+    <rect width="120" height="38" rx="19" fill="#fff" fill-opacity=".12" stroke="#a8a2ff" stroke-opacity=".7"/>
+    <text x="24" y="25" fill="#d7ceff" font-size="14" font-weight="700" letter-spacing="1">DATA &amp; INSIGHTS</text>
+    <text x="0" y="112" fill="#fff" font-size="42" font-weight="700">Data</text>
+    <text x="0" y="162" fill="#fff" font-size="42" font-weight="700">Scientist</text>
+    <text x="2" y="207" fill="#d9d9f1" font-size="19">Turn thoughtful analysis into better decisions.</text>
+    <text x="2" y="252" fill="#a9e7d8" font-size="16" font-weight="600">INNOVATE LABS</text>
+    <path d="M0 292h175" stroke="url(#accent)" stroke-linecap="round" stroke-width="5"/>
+  </g>
+</svg>

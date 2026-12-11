@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title description">
+  <title id="title">Bookkeeper demo role</title>
+  <desc id="description">A neat ledger, calculator, and financial chart illustration for a bookkeeping role.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#173a35"/><stop offset="1" stop-color="#438065"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b8edc8"/><stop offset="1" stop-color="#81d9c8"/></linearGradient>
+  </defs>
+  <rect width="1200" height="480" rx="28" fill="url(#bg)"/>
+  <circle cx="1080" cy="30" r="230" fill="#a9f0cf" opacity=".08"/>
+  <rect x="78" y="73" width="310" height="330" rx="20" fill="#f7fbf6" transform="rotate(-4 78 73)"/>
+  <g transform="rotate(-4 78 73)">
+    <rect x="112" y="112" width="239" height="38" rx="9" fill="#dcefe2"/>
+    <text x="130" y="137" fill="#386e55" font-family="Arial,sans-serif" font-size="15" font-weight="700">MONTHLY LEDGER</text>
+    <path d="M112 175h239M112 219h239M112 263h239M112 307h239M112 351h239" stroke="#d7e3da" stroke-width="2"/>
+    <path d="M178 157v207M266 157v207" stroke="#d7e3da" stroke-width="2"/>
+    <g fill="#639d7b"><circle cx="131" cy="197" r="5"/><circle cx="131" cy="241" r="5"/><circle cx="131" cy="285" r="5"/><circle cx="131" cy="329" r="5"/></g>
+    <g fill="#8ba997"><rect x="196" y="190" width="51" height="7" rx="4"/><rect x="196" y="234" width="51" height="7" rx="4"/><rect x="196" y="278" width="51" height="7" rx="4"/><rect x="196" y="322" width="51" height="7" rx="4"/></g>
+    <g fill="#5b9e76"><rect x="284" y="186" width="43" height="10" rx="5"/><rect x="284" y="230" width="43" height="10" rx="5"/><rect x="284" y="274" width="43" height="10" rx="5"/><rect x="284" y="318" width="43" height="10" rx="5"/></g>
+  </g>
+  <rect x="420" y="137" width="148" height="220" rx="22" fill="#172f30" stroke="#a9e8c2" stroke-opacity=".65"/>
+  <rect x="439" y="159" width="110" height="48" rx="10" fill="#d8f3df"/>
+  <text x="451" y="190" fill="#377052" font-family="Arial,sans-serif" font-size="21" font-weight="700">12,450</text>
+  <g fill="#e4f4e8"><rect x="441" y="226" width="30" height="25" rx="7"/><rect x="480" y="226" width="30" height="25" rx="7"/><rect x="519" y="226" width="30" height="25" rx="7"/><rect x="441" y="262" width="30" height="25" rx="7"/><rect x="480" y="262" width="30" height="25" rx="7"/><rect x="519" y="262" width="30" height="25" rx="7"/><rect x="441" y="298" width="30" height="25" rx="7"/><rect x="480" y="298" width="30" height="25" rx="7"/></g>
+  <rect x="519" y="298" width="30" height="25" rx="7" fill="#8bd3aa"/>
+  <g transform="translate(650 128)" font-family="Arial,sans-serif">
+    <rect width="164" height="38" rx="19" fill="#fff" fill-opacity=".12" stroke="#aeeac4" stroke-opacity=".7"/>
+    <text x="23" y="25" fill="#c6f3d4" font-size="14" font-weight="700" letter-spacing="1">FINANCE &amp; ACCOUNTS</text>
+    <text x="0" y="112" fill="#fff" font-size="42" font-weight="700">Bookkeeper</text>
+    <text x="2" y="160" fill="#e0f0e2" font-size="19">Keep records clear, accurate, and up to date.</text>
+    <text x="2" y="207" fill="#b6edc9" font-size="16" font-weight="600">NORTHSTAR ACCOUNTING DEMO</text>
+    <path d="M0 252h175" stroke="url(#accent)" stroke-linecap="round" stroke-width="5"/>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title description">
+  <title id="title">Senior PHP Developer demo role</title>
+  <desc id="description">A polished code editor illustration for a senior PHP developer role.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#181638"/><stop offset="1" stop-color="#563c9c"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f09bdf"/><stop offset="1" stop-color="#a7a4ff"/></linearGradient>
+  </defs>
+  <rect width="1200" height="480" rx="28" fill="url(#bg)"/>
+  <circle cx="1050" cy="50" r="220" fill="#bb82ff" opacity=".1"/>
+  <circle cx="1010" cy="450" r="200" fill="#43d6cb" opacity=".09"/>
+  <rect x="68" y="72" width="500" height="332" rx="22" fill="#111126" stroke="#b8a5ff" stroke-opacity=".45"/>
+  <path d="M90 72h456a22 22 0 0 1 22 22v42H68V94a22 22 0 0 1 22-22Z" fill="#29264a"/>
+  <circle cx="98" cy="103" r="6" fill="#fb858f"/><circle cx="120" cy="103" r="6" fill="#ffd47a"/><circle cx="142" cy="103" r="6" fill="#68d9b2"/>
+  <text x="182" y="108" fill="#c6bfdc" font-family="Arial,sans-serif" font-size="14">services.php</text>
+  <g font-family="Consolas,monospace" font-size="17">
+    <text x="100" y="174" fill="#f3a5e5">&lt;?php</text>
+    <text x="100" y="214" fill="#a5a1ff">final class</text><text x="214" y="214" fill="#f4eaff"> ProductService</text>
+    <text x="100" y="254" fill="#91e4d7">public function</text><text x="265" y="254" fill="#f4eaff"> deliver(): Result</text>
+    <text x="128" y="294" fill="#f4d18c">return</text><text x="199" y="294" fill="#c8d6ed"> $solution;</text>
+    <text x="100" y="334" fill="#f3a5e5">}</text>
+  </g>
+  <rect x="96" y="358" width="245" height="7" rx="4" fill="url(#accent)" opacity=".8"/>
+  <g transform="translate(650 128)" font-family="Arial,sans-serif">
+    <rect width="150" height="38" rx="19" fill="#fff" fill-opacity=".12" stroke="#d3b4ff" stroke-opacity=".6"/>
+    <text x="23" y="25" fill="#f0c7f1" font-size="14" font-weight="700" letter-spacing="1">ENGINEERING</text>
+    <text x="0" y="112" fill="#fff" font-size="41" font-weight="700">Senior PHP</text>
+    <text x="0" y="162" fill="#fff" font-size="41" font-weight="700">Developer</text>
+    <text x="2" y="207" fill="#d9d3ef" font-size="19">Lead thoughtful work on reliable web products.</text>
+    <text x="2" y="252" fill="#c6b8ff" font-size="16" font-weight="600">TECHCORP SOLUTIONS</text>
+    <path d="M0 292h175" stroke="url(#accent)" stroke-linecap="round" stroke-width="5"/>
+  </g>
+</svg>

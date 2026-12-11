@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title description">
+  <title id="title">Patient Services Assistant demo role</title>
+  <desc id="description">A calm clinic reception illustration representing patient support and appointment coordination.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#123a43"/><stop offset="1" stop-color="#318578"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9bf0d4"/><stop offset="1" stop-color="#b8e4fa"/></linearGradient>
+  </defs>
+  <rect width="1200" height="480" rx="28" fill="url(#bg)"/>
+  <circle cx="110" cy="60" r="230" fill="#9bf0d4" opacity=".08"/>
+  <rect x="70" y="76" width="500" height="330" rx="22" fill="#f4fbf8"/>
+  <rect x="70" y="76" width="500" height="44" rx="22" fill="#dcefe9"/>
+  <path d="M70 98a22 22 0 0 1 22-22h456a22 22 0 0 1 22 22v22H70Z" fill="#dcefe9"/>
+  <rect x="98" y="103" width="148" height="247" rx="16" fill="#e9f4f0"/>
+  <rect x="121" y="137" width="103" height="10" rx="5" fill="#78a99b"/>
+  <rect x="121" y="165" width="78" height="8" rx="4" fill="#b3cbc2"/>
+  <rect x="121" y="188" width="91" height="8" rx="4" fill="#b3cbc2"/>
+  <rect x="121" y="211" width="68" height="8" rx="4" fill="#b3cbc2"/>
+  <rect x="121" y="257" width="82" height="36" rx="18" fill="#c7eee2"/>
+  <rect x="270" y="141" width="268" height="120" rx="18" fill="url(#accent)"/>
+  <circle cx="333" cy="200" r="33" fill="#fff" opacity=".9"/>
+  <path d="M333 181v38M314 200h38" stroke="#278373" stroke-width="8" stroke-linecap="round"/>
+  <rect x="383" y="179" width="120" height="10" rx="5" fill="#5d9c8b"/>
+  <rect x="383" y="200" width="92" height="8" rx="4" fill="#83b9aa"/>
+  <rect x="270" y="284" width="268" height="66" rx="15" fill="#edf6f2"/>
+  <circle cx="300" cy="317" r="10" fill="#54ae99"/><rect x="321" y="311" width="175" height="8" rx="4" fill="#9dbdb2"/><rect x="321" y="328" width="128" height="7" rx="4" fill="#c2d5ce"/>
+  <g transform="translate(650 128)" font-family="Arial,sans-serif">
+    <rect width="128" height="38" rx="19" fill="#fff" fill-opacity=".12" stroke="#a1eed7" stroke-opacity=".65"/>
+    <text x="23" y="25" fill="#b8f5e3" font-size="14" font-weight="700" letter-spacing=".8">HEALTHCARE</text>
+    <text x="0" y="112" fill="#fff" font-size="39" font-weight="700">Patient Services</text>
+    <text x="0" y="162" fill="#fff" font-size="39" font-weight="700">Assistant</text>
+    <text x="2" y="207" fill="#d5eee7" font-size="19">Make every visit feel clear, calm, and welcoming.</text>
+    <text x="2" y="252" fill="#a4f0d7" font-size="16" font-weight="600">COMMUNITY HEALTH DEMO</text>
+    <path d="M0 292h175" stroke="url(#accent)" stroke-linecap="round" stroke-width="5"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="120" viewBox="0 0 520 120" role="img" aria-labelledby="title description">
+  <title id="title">TechCorp Solutions demo logo</title>
+  <desc id="description">A blue and teal code symbol beside the fictional TechCorp Solutions name.</desc>
+  <defs>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#20c5c7"/>
+      <stop offset="1" stop-color="#5267e8"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="8" width="104" height="104" rx="26" fill="#111a35"/>
+  <rect x="12" y="16" width="88" height="88" rx="21" fill="url(#mark)"/>
+  <path d="m43 43-16 17 16 17M77 43l16 17-16 17M65 36 54 84" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+  <text x="130" y="60" fill="#17213f" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" letter-spacing="1.2">TECHCORP</text>
+  <text x="132" y="89" fill="#58657d" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" letter-spacing="5">SOLUTIONS</text>
+</svg>
