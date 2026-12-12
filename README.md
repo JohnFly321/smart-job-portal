@@ -1,16 +1,16 @@
 # SkillBridge
 
-SkillBridge is a PHP and MySQL recruitment platform that helps candidates discover opportunities and helps employers manage job listings and applications. It includes a skills-based job matching workflow and sample listings across multiple industries.
+SkillBridge is a recruitment platform for candidates and employers across a range of industries. Candidates can build profiles around their skills, explore job listings, and manage applications. Employers can publish roles, review applications, and keep hiring activity organized.
 
-## Features
+## Platform features
 
 - Candidate and employer registration, profiles, and dashboards
 - Employer company profiles, job postings, and application management
-- Candidate job search, filtering, applications, and application tracking
-- Skill profiles and ranked job recommendations with match scores
-- Admin tools for managing users, jobs, applications, and skills
+- Candidate job search, filters, applications, and application tracking
+- Skill profiles and recommendations based on role requirements, proficiency, and experience
+- Administrator tools for managing users, jobs, applications, and skills
 - Password recovery using expiring, one-time reset links
-- Responsive interface for desktop and mobile
+- Responsive pages for desktop and mobile
 
 ## Technology
 
@@ -56,6 +56,6 @@ These are local demonstration credentials only. Change or remove them before dep
 - `includes/` contains shared authentication, database, and UI helpers.
 - `migrations/` contains schema and sample-data updates.
 
-## Security and local data
+## Deployment and data
 
-Do not commit `config/database.php`, `config/mail.local.php`, uploaded files, resumes, profile photos, or other personal data. These local files are excluded by `.gitignore`. Use prepared statements and HTTPS, configure production credentials, and review access controls before deploying.
+Use environment-specific database and mail credentials for hosted environments. Review access controls, configure HTTPS and server-side error logging, and use fictional accounts and listings when demonstrating the platform. Keep local credentials, resumes, profile photos, and other personal data out of source control.

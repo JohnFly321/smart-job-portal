@@ -3,9 +3,10 @@
     <div class="row align-items-center">
         <div class="col-md-6">
             <h1 class="fw-bold text-primary">About SkillBridge</h1>
-            <p class="lead text-muted">Bridging the gap between talent and opportunity.</p>
-            <p>SkillBridge is a recruitment platform for candidates and employers across industries—not only technology. Opportunities can come from fields such as healthcare, education, finance, customer service, sales, hospitality, skilled trades, and technology.</p>
-            <p>Candidates can showcase technical, professional, practical, and transferable skills. Employers choose the skills relevant to each role, and match scores compare those requirements with a candidate’s proficiency and experience.</p>
+            <p class="lead text-muted">Recruitment shaped around skills and experience.</p>
+            <p>SkillBridge brings candidates and employers together across fields including healthcare, education, finance, customer service, sales, hospitality, skilled trades, and technology.</p>
+            <p>Candidates can present their experience and skills, search available roles, and follow their applications. Employers can publish vacancies, identify role requirements, and manage applications through a dedicated workspace.</p>
+            <p>Recommendations compare the skills listed for a role with a candidate’s selected skills, proficiency, and experience. They are intended to help users review opportunities; employers remain responsible for their own hiring decisions.</p>
         </div>
         <div class="col-md-6 text-center">
             <i class="fas fa-handshake fa-10x text-primary opacity-25"></i>
@@ -16,22 +17,22 @@
         <div class="col-md-4">
             <div class="feature-card">
                 <div class="icon"><i class="fas fa-chart-simple"></i></div>
-                <h5>Skills-Based Matching</h5>
-                <p class="small text-muted">Match scores use skills, proficiency levels, and experience to compare candidates with open roles.</p>
+                <h5>Role-Based Recommendations</h5>
+                <p class="small text-muted">Candidates can review opportunities against the skills and experience listed for each role.</p>
             </div>
         </div>
         <div class="col-md-4">
             <div class="feature-card">
                 <div class="icon"><i class="fas fa-shield-alt"></i></div>
-                <h5>Secure & Private</h5>
-                <p class="small text-muted">Enterprise-grade security with bcrypt password hashing and prepared SQL statements.</p>
+                <h5>Hiring Workflows</h5>
+                <p class="small text-muted">Employers can publish jobs, review applications, and update candidate statuses from their workspace.</p>
             </div>
         </div>
         <div class="col-md-4">
             <div class="feature-card">
                 <div class="icon"><i class="fas fa-mobile-alt"></i></div>
-                <h5>Fully Responsive</h5>
-                <p class="small text-muted">Access your dashboard, apply for jobs, or manage candidates from any device.</p>
+                <h5>Candidate Tools</h5>
+                <p class="small text-muted">Candidates can maintain a profile, browse jobs, submit applications, and follow application updates.</p>
             </div>
         </div>
     </div>
